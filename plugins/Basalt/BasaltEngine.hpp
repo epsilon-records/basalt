@@ -96,6 +96,9 @@ public:
     }
     void reset() { for (auto& f : flt) for (auto& c : f) c.reset(); snap(); }
 
+    // a NaN or infinite sample would stay in the filters, delays and followers for good, so a bad sample becomes silence
+    static inline float cleanIn(float x) { return std::fabs(x) < 1e6f ? x : 0.f; }
+
     void process(const float* inL, const float* inR, float* outL, float* outR, uint32_t n) {
         int type[2], stages[2], style[2]; float onT[2];
         for (int f = 0; f < 2; ++f) {
@@ -109,7 +112,7 @@ public:
         const float tIn = dbToGain(p[kInGain]), tOut = dbToGain(p[kOutGain]), tMix = clampf(p[kMix], 0.f, 1.f);
 
         for (uint32_t i = 0; i < n; ++i) {
-            const float xl = inL[i], xr = inR[i];
+            const float xl = cleanIn(inL[i]), xr = cleanIn(inR[i]);
             // parameter interpolation; coefficients refreshed every 4 samples
             for (int f = 0; f < 2; ++f) {
                 sOct[f] += (tOct[f] - sOct[f]) * smooth; sRes[f] += (tRes[f] - sRes[f]) * smooth; sOn[f] += (onT[f] - sOn[f]) * fade;
