@@ -1,4 +1,4 @@
-// Basalt — DPF plugin wrapper: parameters, programs, MIDI learn. License: MITNC-1.0.
+// Basalt — DPF plugin wrapper: parameters, programs, MIDI learn. License: MIT.
 #include "DistrhoPlugin.hpp"
 #include "ParamDefs.hpp"
 #include "Presets.hpp"
@@ -26,7 +26,7 @@ protected:
     }
     const char* getMaker() const override { return "Epsilon Audio"; }
     const char* getHomePage() const override { return "https://epsilonrecords.com"; }
-    const char* getLicense() const override { return "LicenseRef-MITNC-1.0"; }
+    const char* getLicense() const override { return "MIT"; }
     uint32_t getVersion() const override { return d_version(1, 2, 0); }
 
     void initAudioPort(bool input, uint32_t index, AudioPort& port) override {

@@ -1,4 +1,4 @@
-// Factory presets (each lists only what it changes from the engine defaults). License: MITNC-1.0.
+// Factory presets (each lists only what it changes from the engine defaults). License: MIT.
 // Engine defaults: filter 1 smooth low pass 24 dB at 2 kHz; filter 2 off (high pass 12 dB at 100 Hz); serial.
 #pragma once
 #include "BasaltEngine.hpp"

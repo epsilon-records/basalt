@@ -1,4 +1,4 @@
-// Basalt — custom vector UI (DPF/NanoVG). Original design. License: MITNC-1.0.
+// Basalt — custom vector UI (DPF/NanoVG). Original design. License: MIT.
 #include "DistrhoUI.hpp"
 #include "ParamDefs.hpp"
 #include "Presets.hpp"
