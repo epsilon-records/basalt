@@ -1,4 +1,4 @@
-// Basalt — DPF plugin wrapper: parameters, programs, MIDI learn. License: MIT.
+// Basalt — DPF plugin wrapper: parameters, programs, MIDI learn. License: MITNC-1.0.
 #if defined(__FINITE_MATH_ONLY__) && __FINITE_MATH_ONLY__
 # error "Build with -fno-finite-math-only (see the Makefile): the engine's NaN checks are compiled out without it"
 #endif
@@ -29,7 +29,7 @@ protected:
     }
     const char* getMaker() const override { return "Epsilon Audio"; }
     const char* getHomePage() const override { return "https://epsilonrecords.com"; }
-    const char* getLicense() const override { return "MIT"; }
+    const char* getLicense() const override { return "LicenseRef-MITNC-1.0"; }
     uint32_t getVersion() const override { return d_version(1, 2, 0); }
 
     void initAudioPort(bool input, uint32_t index, AudioPort& port) override {

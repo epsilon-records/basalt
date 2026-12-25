@@ -2,7 +2,7 @@
 // Clean-room implementation from public, generic techniques: cascaded topology-preserving-transform
 // state-variable filters (Zavalishin) with per-character nonlinearities, Butterworth stage damping,
 // per-sample one-pole parameter smoothing. No third-party product code, assets or disassembly were used.
-// License: MIT (see LICENSE).
+// License: MITNC-1.0 (see LICENSE).
 
 #pragma once
 #include <cmath>
