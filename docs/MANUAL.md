@@ -290,4 +290,4 @@ All parameters can be automated in your DAW.
 
 ---
 
-Basalt is source-available under the MITNC-1.0 license.
+Basalt is free software under the GPL-3.0-or-later license.
